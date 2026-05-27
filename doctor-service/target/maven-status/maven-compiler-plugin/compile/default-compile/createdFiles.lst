@@ -1,5 +1,0 @@
-com\hms\doctor\controller\DoctorController.class
-com\hms\doctor\entity\Doctor.class
-com\hms\doctor\repository\DoctorRepository.class
-com\hms\doctor\DoctorServiceApplication.class
-com\hms\doctor\service\DoctorService.class
